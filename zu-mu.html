@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zoom参加手順書</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', sans-serif;
+            line-height: 1.8;
+            margin: 0;
+            padding: 1rem;
+            background-color: #f9fafb;
+        }
+        
+        .container {
+            max-width: 42rem;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            border-radius: 0.5rem;
+            overflow: hidden;
+        }
+        
+        .header {
+            background: #2563eb;
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+        }
+        
+        .header h1 {
+            font-size: 1.875rem;
+            font-weight: bold;
+            margin: 0.5rem 0;
+        }
+        
+        .content {
+            padding: 1.5rem;
+        }
+        
+        .step-number {
+            min-width: 3rem;
+            height: 3rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            border-radius: 50%;
+            font-size: 1.25rem;
+            font-weight: bold;
+            color: white;
+        }
+        
+        .step-content {
+            display: flex;
+            align-items: center;
+            flex: 1;
+            padding-left: 1rem;
+            font-size: 1.25rem;
+        }
+        
+        .step-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 1.5rem;
+            background: #f8fafc;
+            padding: 1rem;
+            border-radius: 0.75rem;
+            border-left: 4px solid #3b82f6;
+        }
+        
+        .section-title {
+            background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+            color: white;
+            padding: 1rem 1.5rem;
+            border-radius: 0.75rem;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+        
+        .warning-box {
+            background: #fef3c7;
+            border: 2px solid #f59e0b;
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        
+        .warning-box h2 {
+            font-size: 1.25rem;
+            font-weight: bold;
+            color: #92400e;
+            margin-bottom: 0.75rem;
+            text-align: center;
+        }
+        
+        .warning-box ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .warning-box li {
+            font-size: 1.125rem;
+            color: #92400e;
+            margin-bottom: 0.5rem;
+        }
+        
+        .alternative-method {
+            background: #e0f2fe;
+            border: 2px solid #0284c7;
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .alternative-method h2 {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #1e40af;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+        
+        .alternative-method p {
+            font-size: 1.125rem;
+            color: #1e40af;
+            margin-bottom: 1rem;
+            text-align: center;
+            font-weight: 600;
+        }
+        
+        .blue-number {
+            background-color: #3b82f6;
+        }
+        
+        .green-number {
+            background-color: #10b981;
+        }
+        
+        .purple-number {
+            background-color: #8b5cf6;
+        }
+        
+        .red-number {
+            background-color: #ef4444;
+        }
+        
+        @media (max-width: 768px) {
+            body {
+                padding: 0.5rem;
+            }
+            
+            .header h1 {
+                font-size: 1.5rem;
+            }
+            
+            .step-content {
+                font-size: 1.125rem;
+            }
+            
+            .section-title {
+                font-size: 1.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        
+        <!-- タイトル -->
+        <div class="header">
+            <h1>スマートフォンで</h1>
+            <h1>LINEから届いた</h1>
+            <h1>Zoomリンクを開く方法</h1>
+        </div>
+
+        <div class="content">
+            
+            <!-- 注意書き -->
+            <div class="warning-box">
+                <h2>⚠️ 最初に必ずお読みください</h2>
+                <ul>
+                    <li>• この手順通りに行えば必ずZoomに参加できます</li>
+                    <li>• 焦らず、一つずつ順番に進んでください</li>
+                    <li>• 分からない時は家族に手伝ってもらいましょう</li>
+                </ul>
+            </div>
+
+            <!-- 事前準備 -->
+            <div class="section-title">
+                📱 事前準備（必須）
+            </div>
+
+            <div class="step-item">
+                <div class="step-number blue-number">1</div>
+                <div class="step-content">
+                    App Store または Google Play から「Zoom」アプリをダウンロードしてインストール
+                </div>
+            </div>
+
+            <div class="step-item">
+                <div class="step-number blue-number">2</div>
+                <div class="step-content">
+                    必要に応じて Zoom アカウントを作成してログイン
+                </div>
+            </div>
+
+            <div class="step-item">
+                <div class="step-number blue-number">3</div>
+                <div class="step-content">
+                    共有された ミーティングID とパスコードを控える
+                </div>
+            </div>
+
+            <!-- iPhone手順 -->
+            <div class="section-title">
+                🍎 iPhoneの場合
+            </div>
+
+            <div class="step-item">
+                <div class="step-number green-number">1</div>
+                <div class="step-content">
+                    LINEトーク内のZoomリンクをタップ
+                </div>
+            </div>
+
+            <div class="step-item">
+                <div class="step-number green-number">2</div>
+                <div class="step-content">
+                    内蔵ブラウザでZoomページが開いたら、右上の「︙（メニュー）」をタップ
+                </div>
+            </div>
+
+            <div class="step-item">
+                <div class="step-number green-number">3</div>
+                <div class="step-content">
+                    「ブラウザで開く」を選択
+                </div>
+            </div>
+
+            <div class="step-item">
+                <div class="step-number green-number">4</div>
+                <div class="step-content">
+                    Safari など外部ブラウザでZoomページが開く
+                </div>
+            </div>
+
+            <div class="step-item">
+                <div class="step-number green-number">5</div>
+                <div class="step-content">
+                    「このページをZoomアプリで開きますか？」と聞かれたら「開く」を選択
+                </div>
+            </div>
+
+            <div class="step-item">
+                <div class="step-number green-number">6</div>
+                <div class="step-content">
+                    Zoomアプリが起動します
+                </div>
+            </div>
+
+            <div class="step-item">
+                <div class="step-number green-number">7</div>
+                <div class="step-content">
+                    ミーティングパスワード入力画面が出た場合は、ホストから共有されたパスワードを入力
+                </div>
+            </div>
+
+            <div class="step-item">
+                <div class="step-number green-number">8</div>
+                <div class="step-content">
+                    必要に応じて 表示名の入力 や マイク・カメラの許可 を行う
+                </div>
+            </div>
+
+            <!-- Android手順 -->
+            <div class="section-title">
+                🤖 Androidの場合
+            </div>
+
+            <div class="step-item">
+                <div class="step-number purple-number">1</div>
+                <div class="step-content">
+                    LINEトーク内のZoomリンクをタップ
+                </div>
+            </div>
+
+            <div class="step-item">
+                <div class="step-number purple-number">2</div>
+                <div class="step-content">
+                    内蔵ブラウザでZoomページが開いたら、右上の「︙（メニュー）」をタップ
+                </div>
+            </div>
+
+            <div class="step-item">
+                <div class="step-number purple-number">3</div>
+                <div class="step-content">
+                    「他のアプリで開く」または「デフォルトのブラウザで開く」を選択
+                </div>
+            </div>
+
+            <div class="step-item">
+                <div class="step-number purple-number">4</div>
+                <div class="step-content">
+                    Chrome など外部ブラウザでリンクを開く
+                </div>
+            </div>
+
+            <div class="step-item">
+                <div class="step-number purple-number">5</div>
+                <div class="step-content">
+                    「Zoomアプリで開きますか？」と聞かれたら「開く」を選択
+                </div>
+            </div>
+
+            <div class="step-item">
+                <div class="step-number purple-number">6</div>
+                <div class="step-content">
+                    Zoomアプリが起動します
+                </div>
+            </div>
+
+            <div class="step-item">
+                <div class="step-number purple-number">7</div>
+                <div class="step-content">
+                    ミーティングパスワード入力が求められた場合は、ホストから共有されたパスワードを入力
+                </div>
+            </div>
+
+            <div class="step-item">
+                <div class="step-number purple-number">8</div>
+                <div class="step-content">
+                    名前の入力 や マイク・カメラのアクセス許可 を求められたら承認
+                </div>
+            </div>
+
+            <!-- 代替手段 -->
+            <div class="alternative-method">
+                <h2>🆘 うまくいかない時の対処法</h2>
+                <p>
+                    上記の方法でうまく開けない場合は、以下の方法をお試しください
+                </p>
+                
+                <div class="step-item">
+                    <div class="step-number red-number">1</div>
+                    <div class="step-content">
+                        スマートフォンのホーム画面から「Zoom」アプリを直接タップして開く
+                    </div>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-number red-number">2</div>
+                    <div class="step-content">
+                        「ミーティングに参加」ボタンをタップ
+                    </div>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-number red-number">3</div>
+                    <div class="step-content">
+                        <strong>ミーティングID</strong>（数字）を入力する
+                    </div>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-number red-number">4</div>
+                    <div class="step-content">
+                        「参加」ボタンをタップ
+                    </div>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-number red-number">5</div>
+                    <div class="step-content">
+                        <strong>パスコード</strong>（数字や文字）を入力する
+                    </div>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-number red-number">6</div>
+                    <div class="step-content">
+                        参加完了！Zoomミーティングに入室できます
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        // シンプルなページ読み込み完了のログ
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Zoom参加手順書が読み込まれました');
+        });
+
+        // タッチデバイス用のスムーズスクロール最適化
+        if ('ontouchstart' in window) {
+            document.body.style.webkitOverflowScrolling = 'touch';
+        }
+    </script>
+</body>
+</html>
